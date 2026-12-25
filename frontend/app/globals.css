@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.ticker { display: flex; width: max-content; animation: ticker 14s linear infinite; }
+.ticker > span { min-width: calc(100vw - 2rem); }
+@keyframes ticker { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .ticker { animation: none; } }

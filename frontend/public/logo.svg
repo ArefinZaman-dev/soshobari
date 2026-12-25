@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ঘরের ভেতরে ধানের শীষ">
+<path d="M22 112 L120 24 L218 112 M48 96 V208 H192 V96" fill="none" stroke="#1F5132" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M120 90 V208" stroke="#1F5132" stroke-width="6"></path>
+<g fill="#D69A1E"><ellipse cx="120" cy="78" rx="7" ry="15" transform="rotate(0 120 78)"></ellipse><ellipse cx="102" cy="102" rx="7" ry="15" transform="rotate(-38 102 102)"></ellipse><ellipse cx="138" cy="102" rx="7" ry="15" transform="rotate(38 138 102)"></ellipse><ellipse cx="102" cy="128" rx="7" ry="15" transform="rotate(-38 102 128)"></ellipse><ellipse cx="138" cy="128" rx="7" ry="15" transform="rotate(38 138 128)"></ellipse><ellipse cx="102" cy="154" rx="7" ry="15" transform="rotate(-38 102 154)"></ellipse><ellipse cx="138" cy="154" rx="7" ry="15" transform="rotate(38 138 154)"></ellipse></g>
+<path d="M120 198 C92 198 74 184 68 162 C96 164 114 176 120 198 Z M120 198 C148 198 166 184 172 162 C144 164 126 176 120 198 Z" fill="#1F5132"></path>
+</svg>

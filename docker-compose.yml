@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:17
+    environment: {POSTGRES_DB: soshobari, POSTGRES_USER: soshobari, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?set it}"}
+    volumes: [pgdata:/var/lib/postgresql/data]
+  api:
+    image: python:3.12
+    working_dir: /app
+    volumes: [./backend:/app]
+    command: sh -c "pip install -r requirements.txt && python manage.py migrate && python manage.py runserver 0.0.0.0:8000"
+    environment: {DEBUG: "1", POSTGRES_HOST: db, POSTGRES_DB: soshobari, POSTGRES_USER: soshobari, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD}"}
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on: [db]
+volumes: {pgdata: {}}
